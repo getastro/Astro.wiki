@@ -26,7 +26,7 @@ This attribute will take the the content type
 ```html
 <div data-wp-element="posts/10">
 ```
-**Example**: Fetch all posts [data-wp-layout](#data-wp-layout) is required to render multiple items
+**Example**: Fetch all postt. ([data-wp-layout](#data-wp-layout) is required to render multiple items)
 ```html
 <div data-wp-element="posts">
 ```
