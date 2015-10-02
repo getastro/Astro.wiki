@@ -3,12 +3,16 @@
 
 This is attribute will identify the which blog to fetch, it takes blog id or blog link
 
-Example:
+**Example**: Use blog id
 ```html
 // 98941271 is my block id
 <div data-wp-source="https://public-api.wordpress.com/rest/v1.1/sites/98941271/">
+```
 
-// is equivalent to
+**Example**: Use website url
+
+```html
+// getcontentfrom.wordpress.com is my blog url
 <div data-wp-source="https://public-api.wordpress.com/rest/v1.1/sites/getcontentfrom.wordpress.com">
 ```
 
@@ -18,14 +22,48 @@ Example:
 
 This attribute will take the the content type
 
-Example:
+**Example**: Fetch 1 specific post (post id = 10)
 ```html
-// this will fetch the specific post (post id = 10)
 <div data-wp-element="posts/10">
-
-// this will return all matching posts
+```
+**Example**: Fetch all posts
+```html
 <div data-wp-element="posts">
 ```
 
 ##data-wp-template
+`data-wp-template` **Required:** Yes
 
+The properties in the post that you want to render
+[Available post properties](https://developer.wordpress.com/docs/api/1.1/get/sites/%24site/posts/%24post_ID/)
+```html
+<h1 data-wp-template="title"></h1>
+<div data-wp-template="content"></div>
+```
+
+##data-wp-option
+`data-wp-options` **Required:** No
+
+Use `&` to separate each parameter. 
+[Available query parameters](https://developer.wordpress.com/docs/api/1.1/get/sites/%24site/posts/)
+
+
+```html
+// search posts that match api and return 2 posts
+<div data-wp-element="posts" data-wp-option="search=api&number=2">
+```
+
+##data-wp-layout
+`data-wp-layout` **Required:** Yes (When rendering more than 1 posts)
+
+```html
+// displaying a list of post and <ul> and <li> is required format
+<div data-wp-element="posts" data-wp-option="search=api&number=2">
+    <ul data-wp-layout="list">
+        <li>
+            <h1 data-wp-template="title"></h1>
+            <img data-wp-template="featured_image"></img>
+        </li>
+    </ul>
+</div>
+```
