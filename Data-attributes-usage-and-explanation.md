@@ -51,6 +51,9 @@ Use `&` to separate each parameter.
 ```html
 // search posts that match api and return 2 posts
 <div data-wp-element="posts" data-wp-option="search=api&number=2">
+
+// Get a list of post under 'demo' categoory
+<div data-wp-element="posts" data-wp-options="category=demo">
 ```
 
 ##data-wp-layout
