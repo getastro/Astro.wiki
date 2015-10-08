@@ -36,6 +36,7 @@ This attribute will take the the content type
 
 The properties in the post that you want to render
 [Available post properties](https://developer.wordpress.com/docs/api/1.1/get/sites/%24site/posts/%24post_ID/)
+**Examples:** Define template
 ```html
 <h1 data-wp-template="title"></h1>
 <div data-wp-template="content"></div>
