@@ -42,20 +42,31 @@ The properties in the post that you want to render
 <div data-wp-template="content"></div>
 ```
 
-##data-wp-option
-`data-wp-options` **Required:** No
+##data-wp-options
+`data-wp-optionss` **Required:** No
 
 Use `&` to separate each parameter. 
 [Available query parameters](https://developer.wordpress.com/docs/api/1.1/get/sites/%24site/posts/)
 
-
+**Examples:** List multiple posts
 ```html
 // search posts that match api and return 2 posts
 <div data-wp-element="posts" data-wp-option="search=api&number=2">
 
-// Get a list of post under 'demo' categoory
+// Get a list of post under 'demo' categoory and list all of them
 <div data-wp-element="posts" data-wp-options="category=demo">
+<div data-wp-layout=list></div>
 ```
+
+**Examples:** List most recent post
+
+```html
+// Get posts under the category under demo
+// this case without use layout, it means only display 1 post
+<div data-wp-element="posts" data-wp-options="category=demo">
+<h1> data-wp-template="title"></h1>
+```
+
 
 ##data-wp-layout
 `data-wp-layout` **Required:** Yes (When rendering more than 1 posts)
