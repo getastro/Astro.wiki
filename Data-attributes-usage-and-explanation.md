@@ -43,7 +43,7 @@ The properties in the post that you want to render
 ```
 
 ##data-wp-options
-`data-wp-optionss` **Required:** No
+`data-wp-options` **Required:** No
 
 Use `&` to separate each parameter. 
 [Available query parameters](https://developer.wordpress.com/docs/api/1.1/get/sites/%24site/posts/)
@@ -51,7 +51,7 @@ Use `&` to separate each parameter.
 **Examples:** List multiple posts
 ```html
 // search posts that match api and return 2 posts
-<div data-wp-element="posts" data-wp-option="search=api&number=2">
+<div data-wp-element="posts" data-wp-options="search=api&number=2">
 
 // Get a list of post under 'demo' categoory and list all of them
 <div data-wp-element="posts" data-wp-options="category=demo">
@@ -73,7 +73,7 @@ Use `&` to separate each parameter.
 
 ```html
 // displaying a list of post and <ul> and <li> is required format
-<div data-wp-element="posts" data-wp-option="search=api&number=2">
+<div data-wp-element="posts" data-wp-options="search=api&number=2">
     <ul data-wp-layout="list">
         <li>
             <h1 data-wp-template="title"></h1>
