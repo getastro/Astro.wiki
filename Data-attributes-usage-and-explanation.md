@@ -75,8 +75,8 @@ Use `&` to separate each parameter.
 // displaying a list of post and <ul> and <li> is required format
 <div data-wp-element="posts" data-wp-options="search=api&number=2">
     <div data-wp-layout="list">
-            <h1 data-wp-template="title"></h1>
-            <img data-wp-template="featured_image"></img>
+        <h1 data-wp-template="title"></h1>
+        <img data-wp-template="featured_image"></img>
     </div>
 </div>
 ```
