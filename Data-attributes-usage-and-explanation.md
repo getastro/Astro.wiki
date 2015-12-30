@@ -69,12 +69,12 @@ Use `&` to separate each parameter.
 
 
 ##data-wp-layout
-`data-wp-layout` **Required:** Yes (When rendering more than 1 posts)
+`data-wp-layout` **Required:** No (Default value is "single")
 
 ```html
-// displaying a list of post and <ul> and <li> is required format
-<div data-wp-element="posts" data-wp-options="search=api&number=2">
-    <div data-wp-layout="list">
+// displaying a list of post, the attribute is mandatory when display a list 
+<div data-wp-element="posts" data-wp-options="search=api&number=2" data-wp-layout="list">
+    <div>
         <h1 data-wp-template="title"></h1>
         <img data-wp-template="featured_image"></img>
     </div>
